@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="void">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — Onur Bulgen</title>
+<meta name="description" content="Get in touch about a brand, poster, or campaign.">
+<meta property="og:title" content="Contact — Onur Bulgen">
+<meta property="og:description" content="Get in touch about a brand, poster, or campaign.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;600;700;800;900&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<a href="#main" class="ob-skip">Skip to content</a>
+<div class="ob-grain" aria-hidden="true"></div>
+<div class="ob-scanlines" aria-hidden="true"></div>
+<div class="ob-frame" aria-hidden="true"><i></i></div>
+<div class="ob-progress" id="progress" aria-hidden="true"></div>
+
+<header class="ob-topbar">
+  <div class="ob-container ob-topbar__in">
+    <a class="ob-brand" href="index.html"><span class="ob-brand__dot"></span>ONUR BULGEN</a>
+    <nav class="ob-nav" aria-label="Primary">
+      <a href="work.html">Work</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+    <div class="ob-status"><span class="ob-status__dot"></span>AVAILABLE FOR WORK</div>
+    <button class="ob-burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile">≡</button>
+  </div>
+</header>
+
+<div class="ob-mobile" id="mobile" aria-label="Mobile menu">
+  <a href="work.html"><span class="idx">01</span>Work</a>
+  <a href="about.html"><span class="idx">02</span>About</a>
+  <a href="contact.html"><span class="idx">03</span>Contact</a>
+</div>
+
+<main id="main">
+
+<section class="sec wrap">
+  <p class="ob-eyebrow">Contact</p>
+  <h1 class="ob-h1 mt-3" data-scramble>LET'S TALK</h1>
+  <div class="contact-grid mt-7">
+    <form id="contactForm" novalidate>
+      <div class="ob-field"><label class="ob-field__label" for="cName">Name</label><input class="ob-input" id="cName" name="name" required placeholder="Your name"></div>
+      <div class="ob-field mt-5"><label class="ob-field__label" for="cEmail">Email</label><input class="ob-input" id="cEmail" name="email" type="email" required placeholder="you@studio.com"><span class="ob-field__help">Enter a valid email address</span></div>
+      <div class="ob-field mt-5"><label class="ob-field__label" for="cType">Project type</label><select class="ob-select" id="cType" name="type"><option>Brand identity</option><option>Poster / Print</option><option>Social / Campaign</option><option>Presentation</option><option>Something else</option></select></div>
+      <div class="ob-field mt-5"><label class="ob-field__label" for="cMsg">Message</label><textarea class="ob-textarea" id="cMsg" name="message" required placeholder="Tell me about the project…"></textarea></div>
+      <div class="mt-6"><button class="ob-btn ob-btn--primary" type="submit">Send message <span class="ob-btn__arrow">→</span></button></div>
+      <p class="ob-field__help mt-4">No backend wired yet — this opens your mail app. <span class="ph" data-placeholder>Swap for a form endpoint later.</span></p>
+    </form>
+    <div>
+      <dl class="contact-list">
+        <dt>Email</dt><dd><a class="ob-link" href="mailto:hello@onurbulgen.com" data-placeholder>hello@onurbulgen.com</a></dd>
+        <dt>Instagram</dt><dd><a class="ob-link" href="#" data-placeholder>@onurbulgen</a></dd>
+        <dt>Behance</dt><dd><a class="ob-link" href="#" data-placeholder>behance.net/onurbulgen</a></dd>
+        <dt>Location</dt><dd><span class="ph" data-placeholder>Istanbul, TR</span></dd>
+        <dt>Availability</dt><dd><span class="ob-status"><span class="ob-status__dot"></span>Open for projects</span></dd>
+      </dl>
+      <div class="mt-8"><div class="ob-sechead"><span class="ob-sechead__num">01</span><span class="ob-sechead__title">FAQ</span><span class="ob-sechead__lead"></span><span class="ob-sechead__count"></span></div><div class="ob-acc mt-4"><div class="ob-acc__item"><button class="ob-acc__btn" aria-expanded="true">What do you charge?</button><div class="ob-acc__panel is-open"><div><span class="ph" data-placeholder>Project-based. Share the scope and I&#x27;ll send a quote.</span></div></div></div><div class="ob-acc__item"><button class="ob-acc__btn" aria-expanded="false">Do you work remotely?</button><div class="ob-acc__panel"><div><span class="ph" data-placeholder>Yes — worldwide, async-friendly.</span></div></div></div><div class="ob-acc__item"><button class="ob-acc__btn" aria-expanded="false">What&#x27;s your turnaround?</button><div class="ob-acc__panel"><div><span class="ph" data-placeholder>Depends on scope; most identities run a few weeks.</span></div></div></div></div></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ob-footer">
+  <div class="ob-container">
+    <div class="ob-footer__grid">
+      <div>
+        <div class="ob-footer__big">LET'S<br>TALK</div>
+        <p class="ob-small mt-4" style="max-width:34ch">Have a brand, a poster, or a campaign in mind? <a class="ob-link" href="contact.html">Start a project</a>.</p>
+      </div>
+      <div class="ob-footer__col"><h4>Menu</h4>
+        <a href="index.html">Home</a><a href="work.html">Work</a><a href="about.html">About</a><a href="contact.html">Contact</a></div>
+      <div class="ob-footer__col"><h4>Elsewhere</h4>
+        <a href="#" data-placeholder>Instagram</a><a href="#" data-placeholder>Behance</a><a href="#" data-placeholder>LinkedIn</a><a href="contact.html">Email</a></div>
+    </div>
+    <div class="ob-colophon">
+      <span>© 2026 Onur Bulgen · All rights reserved</span>
+      <span>Built on OBSIDIAN INDEX · <span class="ph" data-placeholder>Istanbul</span></span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+<div class="ob-modal" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+  <div class="ob-modal__box">
+    <div class="ob-modal__head">
+      <span class="ob-label" id="lbCount">1 / 1</span>
+      <div class="lb-nav">
+        <button class="ob-modal__close" id="lbPrev" aria-label="Previous">‹</button>
+        <button class="ob-modal__close" id="lbNext" aria-label="Next">›</button>
+        <button class="ob-modal__close" id="lbClose" aria-label="Close">✕</button>
+      </div>
+    </div>
+    <div class="ob-modal__body">
+      <img class="lb-img" id="lbImg" src="" alt="">
+      <p class="ob-figure" style="margin-top:var(--s-3)"><span class="ob-card__meta" id="lbCap"></span></p>
+    </div>
+  </div>
+</div>
+
+<script src="assets/js/site.js"></script>
+</body>
+</html>

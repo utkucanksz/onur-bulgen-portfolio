@@ -1,0 +1,242 @@
+{
+  "logo": {
+    "artnt": {
+      "name": "ARTNT",
+      "files": [
+        "artnt-01.png",
+        "artnt-02.png",
+        "artnt-03.png",
+        "artnt-04.png"
+      ]
+    },
+    "clay": {
+      "name": "Clay",
+      "files": [
+        "clay-01.png",
+        "clay-02.png",
+        "clay-03.png"
+      ]
+    },
+    "firun": {
+      "name": "FİRUN",
+      "files": [
+        "firun-01.png",
+        "firun-02.png",
+        "firun-03.png",
+        "firun-04.png"
+      ]
+    },
+    "iclinic": {
+      "name": "iClinic",
+      "files": [
+        "iclinic-01.png",
+        "iclinic-02.png",
+        "iclinic-03.png"
+      ]
+    },
+    "koriko": {
+      "name": "KORİKO",
+      "files": [
+        "koriko-01.png",
+        "koriko-02.png"
+      ]
+    },
+    "roypak": {
+      "name": "Roypak",
+      "files": [
+        "roypak-01.png",
+        "roypak-02.png",
+        "roypak-03.png"
+      ]
+    },
+    "symbolize": {
+      "name": "Symbolize",
+      "files": [
+        "symbolize-01.png",
+        "symbolize-02.png",
+        "symbolize-03.png",
+        "symbolize-04.png",
+        "symbolize-05.png",
+        "symbolize-06.png",
+        "symbolize-07.png",
+        "symbolize-08.png",
+        "symbolize-09.png",
+        "symbolize-10.png",
+        "symbolize-11.png",
+        "symbolize-12.png",
+        "symbolize-13.png"
+      ]
+    },
+    "vod": {
+      "name": "VOD",
+      "files": [
+        "vod-01.png",
+        "vod-02.png",
+        "vod-03.png",
+        "vod-04.png",
+        "vod-05.png"
+      ]
+    },
+    "panjour": {
+      "name": "Panjour",
+      "files": [
+        "panjour-01.png"
+      ]
+    }
+  },
+  "posters": [
+    {
+      "file": "177.png",
+      "title": "In Situ · Table",
+      "mockup": true
+    },
+    {
+      "file": "artboard-1.png",
+      "title": "A Turkish Woman",
+      "mockup": false
+    },
+    {
+      "file": "chinese-flowes.png",
+      "title": "CHİNESE FLOWES",
+      "mockup": false
+    },
+    {
+      "file": "fixit.png",
+      "title": "Fixit",
+      "mockup": false
+    },
+    {
+      "file": "ojk7de1.png",
+      "title": "In Situ · Wall",
+      "mockup": true
+    },
+    {
+      "file": "pex.png",
+      "title": "Pex",
+      "mockup": false
+    },
+    {
+      "file": "rug.png",
+      "title": "Rug",
+      "mockup": false
+    },
+    {
+      "file": "sanri-01.png",
+      "title": "Sanrı",
+      "mockup": false
+    },
+    {
+      "file": "stay-arab1.png",
+      "title": "Stay / Mantente Libre",
+      "mockup": false
+    },
+    {
+      "file": "surrender.png",
+      "title": "Surrender",
+      "mockup": false
+    },
+    {
+      "file": "untitled-1.png",
+      "title": "Éstafų I",
+      "mockup": false
+    },
+    {
+      "file": "untitled-2.png",
+      "title": "Éstafų II",
+      "mockup": false
+    },
+    {
+      "file": "aa.png",
+      "title": "In Situ · Wall II",
+      "mockup": true
+    },
+    {
+      "file": "aaa-01.png",
+      "title": "Orb Series I",
+      "mockup": false
+    },
+    {
+      "file": "aaa-02.png",
+      "title": "Orb Series II",
+      "mockup": false
+    },
+    {
+      "file": "aaa-03.png",
+      "title": "Orb Series III",
+      "mockup": false
+    },
+    {
+      "file": "aaa-05.png",
+      "title": "Orb Series IV",
+      "mockup": false
+    },
+    {
+      "file": "karinc.png",
+      "title": "karınç",
+      "mockup": false
+    },
+    {
+      "file": "mantente.png",
+      "title": "Mantente (framed)",
+      "mockup": true
+    },
+    {
+      "file": "maymun-ansk.png",
+      "title": "Les Singes Volants",
+      "mockup": false
+    },
+    {
+      "file": "ozgur-ruhlar-icin-bir-ev.png",
+      "title": "özgür ruhlar için bir ev",
+      "mockup": false
+    },
+    {
+      "file": "stay-arab.png",
+      "title": "Stay (variant)",
+      "mockup": false
+    },
+    {
+      "file": "t1.png",
+      "title": "Apparel · Stay",
+      "mockup": true
+    },
+    {
+      "file": "t2.png",
+      "title": "Apparel · Framed",
+      "mockup": true
+    },
+    {
+      "file": "t3.png",
+      "title": "Apparel · Sanrı",
+      "mockup": true
+    },
+    {
+      "file": "t4.png",
+      "title": "Apparel · Fix",
+      "mockup": true
+    },
+    {
+      "file": "tavsan-ansk.png",
+      "title": "tavşan ANSK",
+      "mockup": false
+    }
+  ],
+  "social": [
+    {
+      "file": "lorien-1.png",
+      "caption": "Hero · Gökyüzüne yakın, doğaya ait"
+    },
+    {
+      "file": "lorien-2.png",
+      "caption": "Unit types · 2+1 … 6+1"
+    },
+    {
+      "file": "lorien-3.png",
+      "caption": "Architecture · Prestij doğal bir karar"
+    }
+  ],
+  "doc": {
+    "pdf": "panjour-presentation.pdf",
+    "pages": 13
+  }
+}
